@@ -1,0 +1,2 @@
+# equitarahospitality.web
+company website
